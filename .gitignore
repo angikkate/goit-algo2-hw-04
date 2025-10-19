@@ -1,0 +1,13 @@
+# Кеші Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Віртуальне середовище
+.venv/
+venv/
+env/
+
+# Конфігурації IDE
+.vscode/
+.idea/
